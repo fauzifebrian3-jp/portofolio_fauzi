@@ -1,0 +1,93 @@
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+.nav-link {
+  color: #cbd5e1;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #38bdf8;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: #38bdf8;
+}
+
+.profile-frame {
+  padding: 12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0284c7, #1e293b);
+}
+
+.timeline {
+  max-width: 650px;
+  margin: auto;
+  border-left: 3px solid #0ea5e9;
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -40px;
+  top: 5px;
+  width: 17px;
+  height: 17px;
+  background: #38bdf8;
+  border-radius: 50%;
+}
+
+.timeline-item h3 {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.timeline-item p {
+  color: #94a3b8;
+  margin-top: 5px;
+}
+
+.card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: #38bdf8;
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.skill-card {
+  padding: 25px 15px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  text-align: center;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  background: #0369a1;
+  transform: translateY(-5px);
+}
